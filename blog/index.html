@@ -20,8 +20,10 @@
 <a class="tab on" href="#todas" data-sec="todas">Todas</a>
 <a class="tab" href="#poesias" data-sec="poesias">Poesías</a>
 <a class="tab" href="#prensa" data-sec="prensa">Prensa y presentaciones</a>
+<a class="tab" href="#cuaderno" data-sec="cuaderno">Mi cuaderno</a>
 </nav>
 <main class="list">
+<article class="item" data-sec="cuaderno"><a href="el-poeta-fuera-del-papel.html"><img src="img/el-poeta-fuera-del-papel.jpg" alt="" loading="lazy"></a><div><span class="tag">Mi cuaderno · Personal</span><h2><a href="el-poeta-fuera-del-papel.html">El poeta fuera del papel</a></h2><p class="excerpt">No todo se escribe con tinta. A veces la vida se juega en una cancha, con una paleta en la mano y un amigo del otro lado de la red.</p><a class="more" href="el-poeta-fuera-del-papel.html">LEER LA ENTRADA →</a></div></article>
 <article class="item solo-texto" data-sec="poesias"><div><span class="tag">Poesía · 31 de octubre de 2026</span><h2><a href="el-cuarto-escalon.html">El cuarto escalón</a></h2><p class="excerpt">Armónica vieja, canciones de antaño,<br>lentes negros, bastón blanco,<br>siempre alegre, como esperando<br>esa charla simple de los vecinos de paso…</p><a class="more" href="el-cuarto-escalon.html">LEER POESÍA →</a></div></article>
 <article class="item" data-sec="prensa"><a href="presentacion-espejo-de-papel.html"><img src="img/presentacion-espejo-de-papel.jpg" alt="" loading="lazy"></a><div><span class="tag">Presentación</span><h2><a href="presentacion-espejo-de-papel.html">Huellas en otras voces: la presentación en Café Dickens</a></h2><p class="excerpt">El 16 de octubre, poetas marplatenses leyeron poemas de <em>Espejo de Papel</em> en su primera presentación. Acá están sus voces y mis palabras de esa tarde.</p><a class="more" href="presentacion-espejo-de-papel.html">VER LAS LECTURAS Y EL DISCURSO →</a></div></article>
 <article class="item" data-sec="prensa"><a href="entrevista-radio-brisas.html"><img src="img/entrevista-radio-brisas.jpg" alt="" loading="lazy"></a><div><span class="tag">Entrevista · Radio</span><h2><a href="entrevista-radio-brisas.html">Entrevista en Radio Brisas</a></h2><p class="excerpt">Una charla con Luz Dubedout en el programa «Plan Luz», sobre la poesía, la vida y <em>Espejo de Papel</em>.</p><a class="more" href="entrevista-radio-brisas.html">ESCUCHAR LA ENTREVISTA →</a></div></article>
@@ -35,7 +37,7 @@
 (function(){
   var tabs=document.querySelectorAll('.tab'),items=document.querySelectorAll('.item');
   function show(sec){
-    if(['todas','poesias','prensa'].indexOf(sec)<0)sec='todas';
+    if(['todas','poesias','prensa','cuaderno'].indexOf(sec)<0)sec='todas';
     tabs.forEach(function(t){t.classList.toggle('on',t.dataset.sec===sec)});
     items.forEach(function(i){i.classList.toggle('oculto',sec!=='todas'&&i.dataset.sec!==sec)});
   }
