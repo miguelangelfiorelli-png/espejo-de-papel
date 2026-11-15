@@ -93,3 +93,18 @@ img{max-width:100%;display:block}
 .yt-lecturas{font-size:18px;color:#3c454b;margin:0}
 .yt-link{display:block;margin-top:8px;font:700 12px Arial,sans-serif;letter-spacing:.06em;color:#b3261e;text-decoration:none}
 .yt-link:hover{text-decoration:underline}
+
+/* Poesías escalonadas, 15/11/2026 */
+.escalonado span{display:block}
+.escalonado .e1{padding-left:1.4em}
+.escalonado .e2{padding-left:2.8em}
+.escalonado .e3{padding-left:4.2em}
+.escalonado .e4{padding-left:5.6em}
+.escalonado .e5{padding-left:7em}
+@media(max-width:600px){.escalonado .e1{padding-left:1em}
+.escalonado .e2{padding-left:2em}
+.escalonado .e3{padding-left:3em}
+.escalonado .e4{padding-left:4em}
+.escalonado .e5{padding-left:5em}
+}
+
